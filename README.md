@@ -19,7 +19,7 @@ I didn't start in a CS classroom. I learned to code because I wanted to build re
 
 ### 🛠️ Featured Builds
 
-* **🏎️ [F1 Race Tracker](https://130.61.249.113.sslip.io//)**  
+* **🏎️ [F1 Race Tracker](https://130.61.249.113.sslip.io/)**  
   *Motorsport Data & Telemetry Platform* — 100ms WebSocket state engine, track map, weather analytics & session replays. *(Python, FastAPI, WebSockets, JS, Docker)*
 
 * **❄️ [Ski Snow Tracker](https://ski-snow-app-44nceeyd2bhpfjx2npehba.streamlit.app/)**  
