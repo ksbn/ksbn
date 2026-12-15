@@ -19,6 +19,14 @@ I didn't start in a CS classroom. I learned to code because I wanted to build re
 
 ### 🛠️ Featured Builds
 
+### 🛰️ ASTRAEA — NASA NeoWs Data Pipeline & 3D Control Room *(Work in Progress)*
+An end-to-end data pipeline, contract-first REST API, and interactive 3D orbital visualizer for tracking Near-Earth Objects.
+- **Core:** Idempotent ingestion from NASA NeoWs API into PostgreSQL (`dbmate` migrations), anomaly scoring, and Keplerian orbital math.
+- **API & UI:** OpenAPI 3.1 FastAPI backend with `Idempotency-Key` support + zero-build Three.js 3D space viewport.
+- **AI & Ops:** Human-in-the-loop Watchlist Analyst agent, MCP server (`neo-mcp`) for LLM tools, OpenTelemetry + Grafana LGTM, and 5-job CI/CD.
+- **Stack:** `Python 3.14` · `FastAPI` · `PostgreSQL 15` · `Three.js` · `Docker` · `OpenTelemetry` · `MCP`
+- **Status:** 🚧 Active development — currently expanding multi-year historical replay and batch orbital propagation.
+
 * **🏎️ [F1 Race Tracker](https://130.61.249.113.sslip.io/)**  
   *Motorsport Data & Telemetry Platform* — 100ms WebSocket state engine, track map, weather analytics & session replays. *(Python, FastAPI, WebSockets, JS, Docker)*
 
