@@ -1,6 +1,6 @@
 ### 👤 Hi there, I'm Anastasia 👋
 
-> *Full-Stack Software Engineer driven by music, fast cars, and low-latency code.*
+> *Software Engineer driven by music, fast cars, and low-latency code.*
 
 * 📍 Based in Spain
 * 🏎️ Building real-time telemetry engines and high-throughput backend services
