@@ -30,6 +30,9 @@ An end-to-end data pipeline, contract-first REST API, and interactive 3D orbital
 * **🏎️ [F1 Race Tracker](https://130.61.249.113.sslip.io/)**  
   *Motorsport Data & Telemetry Platform* — 100ms WebSocket state engine, track map, weather analytics & session replays. *(Python, FastAPI, WebSockets, JS, Docker)*
 
+* **💳 [Bill Splitter](https://pet-project-bill-split.vercel.app/)**  
+  *Expense Engine* — Quick expense partition utility. *(JS)*
+
 * **❄️ [Ski Snow Tracker](https://ski-snow-app-44nceeyd2bhpfjx2npehba.streamlit.app/)**  
   *Mountain Conditions Streamer* — Real-time desktop app tracking snow depths & resort weather. *(Python)*
 
@@ -41,9 +44,6 @@ An end-to-end data pipeline, contract-first REST API, and interactive 3D orbital
 
 * **🎙️ [Voice AI Assistant](https://voice-assistant-gray.vercel.app/)**  
   *Voice Interface* — Interactive voice-command processing platform. *(JS, HTML)*
-
-* **💳 [Bill Splitter](https://pet-project-bill-split.vercel.app/)**  
-  *Expense Engine* — Quick expense partition utility. *(JS)*
 
 
 ### 🛠️ Tech Stack & Tools
