@@ -19,7 +19,7 @@ I didn't start in a CS classroom. I learned to code because I wanted to build re
 
 ### 🛠️ Featured Builds
 
-### 🛰️ [ASTRAEA — NASA NeoWs Data Pipeline & 3D Control Room](https://astraea-ctrb7gbgsq-ey.a.run.app) *(Work in Progress)*
+### 🛰️ [ASTRAEA — NASA NeoWs Data Pipeline & 3D Control Room](https://astrarea.cc/) *(Work in Progress)*
 An end-to-end data pipeline, contract-first REST API, and interactive 3D orbital visualizer for tracking Near-Earth Objects.
 - **Core:** Idempotent ingestion from NASA NeoWs API into PostgreSQL (`dbmate` migrations), anomaly scoring, and Keplerian orbital math.
 - **API & UI:** OpenAPI 3.1 FastAPI backend with `Idempotency-Key` support + zero-build Three.js 3D space viewport.
