@@ -19,13 +19,23 @@ I didn't start in a CS classroom. I learned to code because I wanted to build re
 
 ### 🛠️ Featured Builds
 
-### 🛰️ [ASTRAEA — NASA NeoWs Data Pipeline & 3D Control Room](https://astrarea.cc/) *(Work in Progress)*
-An end-to-end data pipeline, contract-first REST API, and interactive 3D orbital visualizer for tracking Near-Earth Objects.
-- **Core:** Idempotent ingestion from NASA NeoWs API into PostgreSQL (`dbmate` migrations), anomaly scoring, and Keplerian orbital math.
-- **API & UI:** OpenAPI 3.1 FastAPI backend with `Idempotency-Key` support + zero-build Three.js 3D space viewport.
-- **AI & Ops:** Human-in-the-loop Watchlist Analyst agent, MCP server (`neo-mcp`) for LLM tools, OpenTelemetry + Grafana LGTM, and 5-job CI/CD.
-- **Stack:** `Python 3.14` · `FastAPI` · `PostgreSQL 15` · `Three.js` · `Docker` · `OpenTelemetry` · `MCP`
-- **Status:** 🚧 Active development — currently expanding multi-year historical replay and batch orbital propagation.
+### 🛰️ [ASTRAEA](https://github.com/ksbn/neo-project): a planetary-defence control room for near-Earth asteroids
+
+A deployed, multi-user web app that tracks near-Earth asteroids from NASA's open data, flags close passes,
+shows them in 3D, and uses an AI analyst that proposes but never acts without a person's approval.
+**Live: [astrarea.cc](https://astrarea.cc)** (Google sign-in)
+
+- **Data pipeline:** NASA NeoWs ingestion three times a day on a GitHub Actions schedule; idempotent and validated,
+  into PostgreSQL with dbmate migrations and CI checks for unsafe ones. Rule-based alert scoring and Keplerian orbital maths.
+- **API and UI:** contract-first FastAPI (OpenAPI 3.1 written first, every response tested against it), `Idempotency-Key`
+  on writes. No-build ES modules dashboard and a three.js viewport with real sunlight, the Moon and the planets.
+- **AI:** an LLM agent (Groq) with read-only tools proposes objects to watch; a person approves every change, and the
+  rules take over if the model fails. An MCP server (10 tools, OAuth) lets Claude, ChatGPT or Cursor use the app.
+- **Ops:** Cloud Run and Neon; CI/CD with Workload Identity Federation, migrations before deploy, smoke test, then
+  promote. Secret Manager, Trivy scans, OpenTelemetry into Grafana Cloud, and 19 [ADRs](https://github.com/ksbn/neo-project/tree/main/docs/adr).
+
+`Python 3.14` `FastAPI` `PostgreSQL 18` `three.js` `Docker` `Cloud Run` `GitHub Actions` `OpenTelemetry` `Grafana` `MCP`
+
 
 * **🏎️ [F1 Race Tracker](https://130.61.249.113.sslip.io/)**  
   *Motorsport Data & Telemetry Platform* — 100ms WebSocket state engine, track map, weather analytics & session replays. *(Python, FastAPI, WebSockets, JS, Docker)*
